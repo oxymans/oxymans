@@ -1,13 +1,13 @@
 #                                                                    
 
 <p align="center">
-<a href="https://twitter.com/0xSTRENBOW" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="wh6" height="20" width="20" /></a>
+<a href="https://twitter.com/OXYMANS" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="wh6" height="20" width="20" /></a>
 </p>
 
 <img align="right" alt="GIF" src="https://i.pinimg.com/564x/04/95/3c/04953cec39bba5766fb3f522a129503f.jpg"/>
 
-<p align="center">Hello, My name is STRENBOW, Im just someone Who lost his real life (-_-) .</p>
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=STRENBOW" alt="maykbrito" /> </p>
+<p align="center">Hello, My name is OXYMANS, Im just someone Who lost his real life (-_-) .</p>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=OXYMANS" alt="maykbrito" /> </p>
 
 
 #                                                                    *Languages and tools*
@@ -31,4 +31,4 @@
 #                                                                     *STATS*
 
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=STRENBOW&show_icons=true&theme=dark)](https://github.com/extimative/github-readme-stats)  ![Top Langs](https://github-readme-stats.vercel.app/api?username=STRENBOW&show_icons=true&theme=dark)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=OXYMANS&show_icons=true&theme=dark)](https://github.com/extimative/github-readme-stats)  ![Top Langs](https://github-readme-stats.vercel.app/api?username=OXYMANS&show_icons=true&theme=dark)
